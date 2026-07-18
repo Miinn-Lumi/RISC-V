@@ -1,0 +1,16 @@
+// Program HEX file for IMEM (RISC-V RV32I Instructions)
+// Format: 32-bit hex words without 0x prefix
+002081b3 // [0x00] add  x3, x1, x2
+402081b3 // [0x04] sub  x3, x1, x2
+00a08113 // [0x08] addi x2, x1, 10
+00a12113 // [0x0C] slti x2, x2, 10
+00008103 // [0x10] lb   x2, 0(x1)
+00009103 // [0x14] lh   x2, 0(x1)
+0000a103 // [0x18] lw   x2, 0(x1)
+0000c103 // [0x1C] lbu  x2, 0(x1)
+00208023 // [0x20] sb   x2, 0(x1)
+00209023 // [0x24] sh   x2, 0(x1)
+0020a023 // [0x28] sw   x2, 0(x1)
+00208463 // [0x2C] beq  x1, x2, +8
+000000ef // [0x30] jal  x1, +0
+000000b7 // [0x34] lui  x1, 0

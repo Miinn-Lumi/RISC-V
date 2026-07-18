@@ -1,0 +1,5 @@
+# Simulation binaries and build outputs
+riscv_sim_full
+test_sim
+*.exe
+*.out
